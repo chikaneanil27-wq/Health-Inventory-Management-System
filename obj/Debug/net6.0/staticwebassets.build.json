@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "fFKde3qUa0x6sjfIcW7r6/yAgwIeCpB5OS0iqHPbRxU=",
+  "Source": "HIMSWebAPI",
+  "BasePath": "_content/HIMSWebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
